@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  background: linear-gradient(-45deg, #535010, #13212c, #231b34, hsl(315, 35%, 18%));
+  background-size: 400% 400%;
+  animation: gradient 5s ease infinite;
+  font-family: "Smooch Sans", sans-serif;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
